@@ -1,7 +1,7 @@
 ## Greetings!👋
 
 - 😄 Pronouns: she/her
-- 🔭 Adulting
+- 🔭 Adulting...
 - 🌱 Growth is key
 
 <!--
